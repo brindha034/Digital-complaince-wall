@@ -7,6 +7,19 @@ A full‑stack web app for students to submit complaints (with optional file pro
 - Node.js and npm
 - MongoDB Atlas account (connection string)
 
+To Run:
+frontend:
+cd client 
+npm install
+npm run dev
+
+Backend:
+cd server
+npm i express helmet express-rate-limit  morgan cors
+cd src
+node index.js
+
+
 ### Backend Setup
 1. Copy environment file and fill values:
    - Copy `server/.env.example` → `server/.env`
