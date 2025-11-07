@@ -9,15 +9,15 @@ A full‑stack web app for students to submit complaints (with optional file pro
 
 To Run:
 frontend:
-cd client 
-npm install
-npm run dev
+  ||cd client 
+ ||npm install
+ ||npm run dev
 
 Backend:
-cd server
-npm i express helmet express-rate-limit  morgan cors
-cd src
-node index.js
+||cd server
+||npm i express helmet express-rate-limit  morgan cors
+||cd src
+||node index.js
 
 
 ### Backend Setup
